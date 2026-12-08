@@ -56,7 +56,3 @@ Assets/Scripts/
 ├── Core/   lógica: grilla, validador, fitness, genético, WFC y experimentos
 └── View/   interfaz: renderizado, editor y paneles
 ```
-
-## Uso de herramientas de asistencia
-
-Se usó **Claude (Anthropic)** como asistente para la arquitectura, el código y la interfaz. Las decisiones de diseño fueron revisadas, probadas y ajustadas por el autor. Las 3 mazmorras de ejemplo de WFC son un punto de partida; las demás las aporta quien use la herramienta.
