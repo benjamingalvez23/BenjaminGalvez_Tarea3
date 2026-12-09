@@ -4,8 +4,7 @@
 
 Proyecto de la **Tarea 3 de IA y PCG para Videojuegos** (Universidad de Talca, prof. Nicolás Romero), hecho en **Unity 2D**.
 
-**Jugar en el navegador:** [ENLACE A ITCH.IO]
-**Informe técnico:** [ENLACE O ARCHIVO DEL INFORME]
+**Jugar en el navegador:** https://benja12.itch.io/dungeon-forge
 **Autor:** Benjamín Maximiliano Galvez Toledo
 
 ---
